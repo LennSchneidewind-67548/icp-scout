@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/header-dark.png">
+  <img alt="icp-scout" src="docs/assets/header-light.png">
+</picture>
+
 # icp-scout
 
 icp-scout maps a whole market from open data, researches a shortlist with an AI agent, scores it with a rubric you can read, and hands SDRs a ranked queue.
